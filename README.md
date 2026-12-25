@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:00ff41&height=2&section=header" width="100%"/>
 
 <a href="https://github.com/idiljot-singh">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=whoami;Diljot+Singh+Johal;cd+%2Fcybersecurity+%26%26+ls+-la;CTI+%7C+OSINT+%7C+Digital+Forensics;nmap+-sV+--open+the-next-opportunity" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=whoami;Diljot+Singh+Johal;CTI+%7C+AI+security+%7C+security+tooling;based+in+Finland" alt="Typing SVG" />
 </a>
 
 [![Portfolio](https://img.shields.io/badge/-idiljot--singh.github.io-000000?style=for-the-badge&logo=googlechrome&logoColor=00FF41)](https://idiljot-singh.github.io)
@@ -11,78 +11,65 @@
 </div>
 
 ```bash
-┌──(diljot㉿tampere)-[~]
+┌──(diljot㉿finland)-[~]
 └─$ cat profile.txt
 ```
 
 <div align="center">
 
-Final-year **BEng ICT Bioeconomy** student at [HAMK](https://www.hamk.fi), Finland : building a
-**Cyber Threat Intelligence process** for a Finnish engineering consultancy as my Bachelor's thesis,
-applying **STIX 2.1/TAXII · MITRE ATT&CK/D3FEND · NIST CSF 2.0 · Diamond Model**.
+**Diljot Singh Johal** — final-year **BEng ICT** student at [Häme University of Applied Sciences (HAMK)](https://www.hamk.fi), Finland.
+Circular Economy programme, Cybersecurity specialisation (36 ECTS). Graduating December 2026, GPA 4.0/5.0.
 
-`root@kali:~# ` recon, exploitation, forensics, and OSINT — documented, not just done.
-
-Now shipping **[Stenwatch](https://github.com/idiljot-singh/Stenwatch)**: an open-source CTI pipeline that narrows every CVE in the world down to the few that matter to one organisation.
+Focus: Cyber Threat Intelligence (CTI), AI security, and security tooling.
 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00ff41,100:0d1117&height=2&section=header" width="100%"/>
 
+### `$ cat thesis.md`
+
+*Development of a Cyber Threat Intelligence Process: A Case Study of a Finnish Engineering and Consulting Organization* — commissioned by **A-Insinöörit (AINS Group)**. Grade 4/5, November 2026.
+
 ### `$ ls arsenal/`
 
 <div align="center">
 
+![C#](https://img.shields.io/badge/-C%23-000000?style=for-the-badge&logo=csharp&logoColor=00FF41)
+![.NET](https://img.shields.io/badge/-.NET%208-000000?style=for-the-badge&logo=dotnet&logoColor=00FF41)
 ![Python](https://img.shields.io/badge/-Python-000000?style=for-the-badge&logo=python&logoColor=00FF41)
-![Nmap](https://img.shields.io/badge/-Nmap-000000?style=for-the-badge&logo=nmap&logoColor=00FF41)
-![Wireshark](https://img.shields.io/badge/-Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=00FF41)
-![Metasploit](https://img.shields.io/badge/-Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=00FF41)
-![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=00FF41)
-![Linux](https://img.shields.io/badge/-Linux-000000?style=for-the-badge&logo=linux&logoColor=00FF41)
+![Rust](https://img.shields.io/badge/-Rust-000000?style=for-the-badge&logo=rust&logoColor=00FF41)
+![TypeScript](https://img.shields.io/badge/-TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=00FF41)
+![SQL](https://img.shields.io/badge/-SQL-000000?style=for-the-badge&logo=postgresql&logoColor=00FF41)
 ![MITRE ATT&CK](https://img.shields.io/badge/-MITRE%20ATT%26CK-000000?style=for-the-badge&logo=mitre&logoColor=00FF41)
-![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=00FF41)
-![SQL](https://img.shields.io/badge/-SQL-000000?style=for-the-badge&logo=mysql&logoColor=00FF41)
+![Linux](https://img.shields.io/badge/-Linux-000000?style=for-the-badge&logo=linux&logoColor=00FF41)
 ![Docker](https://img.shields.io/badge/-Docker-000000?style=for-the-badge&logo=docker&logoColor=00FF41)
 ![Git](https://img.shields.io/badge/-Git-000000?style=for-the-badge&logo=git&logoColor=00FF41)
-![Solidity](https://img.shields.io/badge/-Solidity-000000?style=for-the-badge&logo=solidity&logoColor=00FF41)
 
 </div>
 
-### `$ ./stenwatch --featured`
+### `$ ./projects --featured`
 
 <div align="center">
 
-<a href="https://idiljot-singh.github.io/Stenwatch/"><img src="https://raw.githubusercontent.com/idiljot-singh/Stenwatch/main/docs/img/console.png" alt="Stenwatch console: a funnel from every CVE to the few that need action" width="90%"/></a>
+<a href="https://idiljot-singh.github.io/Stenwatch/"><img src="https://raw.githubusercontent.com/idiljot-singh/Stenwatch/main/docs/img/app-triage.jpg" alt="Stenwatch morning triage: a Defender export ranked into fix actions, each with its reason" width="90%"/></a>
 
-**Stenwatch**: threat-informed CVE prioritisation. From ~40,000 CVEs a year to the handful attackers are using against *you*, with a reason for every decision.
-KEV · EPSS · MITRE ATT&CK · STIX 2.1 · explainable scoring · runs entirely on your machine.
+**[Stenwatch](https://github.com/idiljot-singh/Stenwatch)** — threat-informed CVE prioritisation, as a Windows desktop app and CLI (C#, .NET 8, WPF). Combines CISA KEV, FIRST EPSS, MITRE ATT&CK, D3FEND, and STIX 2.1. Published on the Microsoft Store.
 
 [![Live page](https://img.shields.io/badge/-Live%20page-000000?style=for-the-badge&logo=googlechrome&logoColor=3ee6a8)](https://idiljot-singh.github.io/Stenwatch/)
+[![Microsoft Store](https://img.shields.io/badge/-Microsoft%20Store-000000?style=for-the-badge&logo=microsoft&logoColor=3ee6a8)](https://apps.microsoft.com/detail/9PBKG30523KJ)
 [![Repo](https://img.shields.io/badge/-Stenwatch-000000?style=for-the-badge&logo=github&logoColor=3ee6a8)](https://github.com/idiljot-singh/Stenwatch)
 
 </div>
 
-### `$ ls -la ~/projects/`
-
-<div align="center">
-
-| Repo | What it is |
+| Project | What it is |
 |---|---|
-<!--REPOS-->
-| [`Stenwatch`](https://github.com/idiljot-singh/Stenwatch) | Threat-informed CVE prioritisation: from every CVE in the world to the few that matter to your organisation. Explainable CTI pipeline with KEV, EPSS, MITRE ATT&CK and STIX 2.1. |
-| [`security-portfolio`](https://github.com/idiljot-singh/security-portfolio) | Consolidated index of all penetration-testing, forensics, and OSINT reports |
-| [`osint-infrastructure-recon`](https://github.com/idiljot-singh/osint-infrastructure-recon) | Infrastructure reconnaissance using Shodan, Censys, DNS/WHOIS enumeration |
-| [`cybersec4europe-forensics`](https://github.com/idiljot-singh/cybersec4europe-forensics) | Reconstructed a phishing + SQLi attack chain from Apache logs correlated with Nessus/Nmap/Nikto scans |
-| [`social-engineering-attack-simulation`](https://github.com/idiljot-singh/social-engineering-attack-simulation) | Simulated social engineering / pretext attack exercise |
-| [`metasploitable2-penetration-test`](https://github.com/idiljot-singh/metasploitable2-penetration-test) | 10-12 validated exploitable vulns (root bind shell, vsftpd backdoor, Samba/Java RMI RCE) via Nmap + Metasploit, full remediation report |
-| [`iot-data-projects`](https://github.com/idiljot-singh/iot-data-projects) | IoT/embedded sensing projects (Raspberry Pi, data analytics) |
-| [`da-vivian-code-ctf`](https://github.com/idiljot-singh/da-vivian-code-ctf) | CTF write-up and solution walkthrough |
-| [`ethical-hacking-lab`](https://github.com/idiljot-singh/ethical-hacking-lab) | General ethical hacking coursework and lab exercises |
-| [`nixu-challenge-ctf`](https://github.com/idiljot-singh/nixu-challenge-ctf) | Multi-layer obfuscated flag recovery from a phishing PCAP (Wireshark, CyberChef) + Windows memory forensics (Volatility) |
-| [`osint-self-audit`](https://github.com/idiljot-singh/osint-self-audit) | Self-directed OSINT exposure audit and digital footprint analysis |
-<!--/REPOS-->
+| [`Qent`](https://github.com/idiljot-singh/Qent) | PIR-driven threat intelligence platform. Single-file Python 3.12 (stdlib + SQLite). Filters 8 public feeds plus MISP, runs ATT&CK-mapped log detections, and exports STIX 2.1 / TAXII 2.1. [Live page](https://idiljot-singh.github.io/Qent/). |
+| [`AEGIS`](https://github.com/idiljot-singh/aegis) *(in development)* | Multi-tenant AI-agent governance and security platform built on MITRE ATLAS. Rust/axum, PostgreSQL 16 with row-level security, TypeScript/React. |
+| **VibeDefense** *(private, in development)* | AI-assisted pentesting and PR-remediation platform for apps built with AI coding agents, with code-enforced ownership proof. TypeScript / Node.js 22 monorepo; EU CRA / NIS2 risk register. |
 
-</div>
+### `$ ls labs/`
+
+Lab notes and write-ups live in [security-portfolio](https://github.com/idiljot-singh/security-portfolio). Individual exercises: [cybersec4europe-forensics](https://github.com/idiljot-singh/cybersec4europe-forensics) (phishing and SQL injection reconstructed from Apache logs), [nixu-challenge-ctf](https://github.com/idiljot-singh/nixu-challenge-ctf) (PCAP and Windows memory forensics), and [da-vivian-code-ctf](https://github.com/idiljot-singh/da-vivian-code-ctf) (recon-to-flag walkthrough).
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:00ff41&height=2&section=header" width="100%"/>
 
@@ -111,10 +98,10 @@ KEV · EPSS · MITRE ATT&CK · STIX 2.1 · explainable scoring · runs entirely 
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/-Johaldiljotsingh%40gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=00FF41)](mailto:Johaldiljotsingh@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41)](https://linkedin.com/in/diljotsinghjohal)
+[![Email](https://img.shields.io/badge/-johaldiljotsingh%40gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=00FF41)](mailto:johaldiljotsingh@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41)](https://www.linkedin.com/in/diljotsinghjohal)
 
-`root@kali:~# ` open to junior cybersecurity / IT roles — Finland or remote
+Based in Finland.
 
 </div>
 
